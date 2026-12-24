@@ -1,0 +1,305 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Wishlist 1.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: zestcart-wishlist\n"
+
+#. Plugin Name of the plugin
+#: zestcart-wishlist.php
+msgid "ZestCart Wishlist"
+msgstr "ZestCart قائمة الأمنيات"
+
+#. Plugin URI of the plugin
+#: zestcart-wishlist.php
+msgid "https://zestcart.io"
+msgstr ""
+
+#. Description of the plugin
+#: zestcart-wishlist.php
+msgid "Shoppers save products with a heart on product pages and in the shop, see them on a Wishlist page and in My account, share their list and turn it into a gift registry."
+msgstr "يحفظ العملاء المنتجات بقلب في صفحات المنتجات وفي المتجر، ويرونها في صفحة قائمة الأمنيات وفي حسابي، ويشاركون قائمتهم ويحوّلونها إلى قائمة هدايا."
+
+#. Author of the plugin
+#: zestcart-wishlist.php
+msgid "ZestCart"
+msgstr ""
+
+#: src/Front.php:130
+#: assets/wishlist.js:44
+msgid "Add to wishlist"
+msgstr "أضف إلى قائمة الأمنيات"
+
+#. translators: %s: product name.
+#: src/Front.php:150
+#, php-format
+msgid "Save %s to wishlist"
+msgstr "احفظ %s في قائمة الأمنيات"
+
+#: src/Front.php:151
+#: src/Front.php:202
+#: src/Front.php:244
+#: src/Front.php:368
+#: src/manifest-strings.php:10
+msgid "Wishlist"
+msgstr "قائمة الأمنيات"
+
+#. translators: %d: units bought as gifts so far.
+#: src/Front.php:171
+#, php-format
+msgid "%d bought"
+msgid_plural "%d bought"
+msgstr[0] "لم يُشترَ شيء"
+msgstr[1] "اشتُري %d"
+msgstr[2] "اشتُري %d"
+msgstr[3] "اشتُري %d"
+msgstr[4] "اشتُري %d"
+msgstr[5] "اشتُري %d"
+
+#: src/Front.php:173
+msgid "Wanted"
+msgstr "المطلوب"
+
+#. translators: 1: units wanted, 2: units still needed.
+#: src/Front.php:181
+#, php-format
+msgid "Wanted %1$d · %2$d still needed"
+msgid_plural "Wanted %1$d · %2$d still needed"
+msgstr[0] "المطلوب %1$d · المتبقي %2$d"
+msgstr[1] "المطلوب %1$d · المتبقي %2$d"
+msgstr[2] "المطلوب %1$d · المتبقي %2$d"
+msgstr[3] "المطلوب %1$d · المتبقي %2$d"
+msgstr[4] "المطلوب %1$d · المتبقي %2$d"
+msgstr[5] "المطلوب %1$d · المتبقي %2$d"
+
+#: src/Front.php:182
+msgid "All bought, thank you"
+msgstr "اشتُري كل شيء، شكرًا لكم"
+
+#: src/Front.php:187
+msgid "Buy as a gift"
+msgstr "اشترِه هدية"
+
+#: src/Front.php:188
+msgid "See the product"
+msgstr "عرض المنتج"
+
+#: src/Front.php:272
+msgid "This wishlist link no longer works."
+msgstr "رابط قائمة الأمنيات هذا لم يعد يعمل."
+
+#. translators: %s: the owner's first name.
+#: src/Front.php:279
+#, php-format
+msgid "%s’s wishlist"
+msgstr "قائمة أمنيات %s"
+
+#: src/Front.php:280
+msgid "A shared wishlist"
+msgstr "قائمة أمنيات مشتركة"
+
+#. translators: %s: the owner's first name.
+#: src/Front.php:328
+#, php-format
+msgid "%s’s gift registry"
+msgstr "قائمة هدايا %s"
+
+#: src/Front.php:329
+#: src/Front.php:347
+msgid "Gift registry"
+msgstr "قائمة الهدايا"
+
+#: src/Front.php:338
+msgid "Choose “Buy as a gift” and it’s counted here once your order is paid, so nobody buys the same thing twice."
+msgstr "اختر «اشترِه هدية» وسيُحتسب هنا بعد دفع طلبك، حتى لا يشتري أحد الشيء نفسه مرتين."
+
+#: src/Front.php:349
+msgid "Your list is a gift registry. Friends who open your link see how many of each thing you’d like and buy them as gifts; what they buy is counted once their order is paid."
+msgstr "قائمتك قائمة هدايا. يرى الأصدقاء الذين يفتحون رابطك كم تريد من كل شيء ويشترونه لك هدية، ويُحتسب ما يشترونه بعد دفع طلبهم."
+
+#: src/Front.php:350
+msgid "Moving house, getting married or celebrating? Give your list a name and it becomes a gift registry: friends see how many of each thing you’d like and buy them as gifts."
+msgstr "تنتقل إلى بيت جديد أو تتزوج أو تحتفل؟ أعطِ قائمتك اسمًا لتصبح قائمة هدايا: يرى أصدقاؤك كم تريد من كل شيء ويشترونه لك هدية."
+
+#: src/Front.php:351
+msgid "Occasion"
+msgstr "المناسبة"
+
+#: src/Front.php:351
+msgid "Sam and Alex’s housewarming"
+msgstr "حفلة البيت الجديد لسام وأليكس"
+
+#: src/Front.php:352
+msgid "Date (optional)"
+msgstr "التاريخ (اختياري)"
+
+#: src/Front.php:353
+msgid "A note for your guests (optional)"
+msgstr "ملاحظة لضيوفك (اختياري)"
+
+#: src/Front.php:354
+msgid "Save the registry"
+msgstr "احفظ القائمة"
+
+#: src/Front.php:354
+msgid "Make it a gift registry"
+msgstr "حوّلها إلى قائمة هدايا"
+
+#: src/Front.php:355
+msgid "Turn the registry off"
+msgstr "أوقف قائمة الهدايا"
+
+#: src/Front.php:401
+msgid "Your wishlist is empty"
+msgstr "قائمة أمنياتك فارغة"
+
+#: src/Front.php:401
+msgid "Nothing saved here yet"
+msgstr "لا يوجد شيء محفوظ هنا بعد"
+
+#: src/Front.php:402
+msgid "Tap the heart on any product to save it here for later."
+msgstr "اضغط على القلب في أي منتج لحفظه هنا لوقت لاحق."
+
+#: src/Front.php:403
+msgid "Browse the shop"
+msgstr "تصفح المتجر"
+
+#. translators: %s: "Log in" link.
+#: src/Front.php:410
+#, php-format
+msgid "Saved in this browser. %s to keep your wishlist on every device."
+msgstr "محفوظة في هذا المتصفح. %s للاحتفاظ بقائمة أمنياتك على كل أجهزتك."
+
+#: src/Front.php:411
+#: src/Front.php:440
+msgid "Log in"
+msgstr "سجّل الدخول"
+
+#: src/Front.php:429
+msgid "Share your wishlist"
+msgstr "شارك قائمة أمنياتك"
+
+#: src/Front.php:430
+msgid "Anyone with this link can see the products on your wishlist, and your first name."
+msgstr "يمكن لأي شخص لديه هذا الرابط رؤية منتجات قائمة أمنياتك واسمك الأول."
+
+#: src/Front.php:432
+msgid "Copy link"
+msgstr "نسخ الرابط"
+
+#. translators: %s: "Log in" link.
+#: src/Front.php:439
+#, php-format
+msgid "%s to share your list or make it a gift registry."
+msgstr "%s لمشاركة قائمتك أو تحويلها إلى قائمة هدايا."
+
+#. translators: %s: the registry's title, e.g. "Sam and Alex's housewarming".
+#: src/Gifts.php:89
+#, php-format
+msgid "Gift for %s"
+msgstr "هدية لـ: %s"
+
+#: src/manifest-strings.php:11
+msgid "Shoppers save products with a heart on product pages and in the shop, find them on their Wishlist page and in My account, share the list with a link, and can turn it into a gift registry."
+msgstr "يحفظ العملاء المنتجات بقلب في صفحات المنتجات وفي المتجر، ويجدونها في صفحة قائمة الأمنيات وفي حسابي، ويشاركون القائمة برابط، ويمكنهم تحويلها إلى قائمة هدايا."
+
+#: src/manifest-strings.php:12
+msgid "Guests can save products without an account"
+msgstr "يمكن للزوار حفظ المنتجات بدون حساب"
+
+#: src/manifest-strings.php:13
+msgid "Kept in their browser, and moved to their account when they log in. Off: the heart asks them to log in first."
+msgstr "تُحفظ في متصفحهم وتنتقل إلى حسابهم عند تسجيل الدخول. عند الإيقاف: يطلب القلب منهم تسجيل الدخول أولًا."
+
+#: src/manifest-strings.php:14
+msgid "Show the heart on products in the shop"
+msgstr "عرض القلب على المنتجات في المتجر"
+
+#: src/manifest-strings.php:15
+msgid "On product cards in the shop, categories and related products. The product page always has it."
+msgstr "على بطاقات المنتجات في المتجر والفئات والمنتجات ذات الصلة. صفحة المنتج تعرضه دائمًا."
+
+#: src/manifest-strings.php:16
+msgid "Show a wishlist link next to the cart in the header"
+msgstr "عرض رابط قائمة الأمنيات بجانب السلة في الترويسة"
+
+#: src/manifest-strings.php:17
+msgid "Beside ZestCart's mini cart. Elsewhere, use the [zestcart_wishlist_link] shortcode."
+msgstr "بجانب السلة المصغرة في ZestCart. في أماكن أخرى استخدم الرمز القصير [zestcart_wishlist_link]."
+
+#: src/manifest-strings.php:18
+msgid "Shoppers can turn their wishlist into a gift registry"
+msgstr "يمكن للعملاء تحويل قائمة أمنياتهم إلى قائمة هدايا"
+
+#: src/manifest-strings.php:19
+msgid "They name the occasion and how many of each thing they'd like. Friends who open the share link buy them as gifts, and what's bought is counted once the order is paid."
+msgstr "يسمّون المناسبة وكم يريدون من كل شيء. يشتريها الأصدقاء الذين يفتحون رابط المشاركة هدايا، ويُحتسب ما اشتُري بعد دفع الطلب."
+
+#: src/Rest.php:39
+msgid "Please log in to save products."
+msgstr "يرجى تسجيل الدخول لحفظ المنتجات."
+
+#: src/Rest.php:47
+msgid "Gift registries are turned off in this shop."
+msgstr "قوائم الهدايا متوقفة في هذا المتجر."
+
+#: src/Rest.php:85
+msgid "That product isn’t on your list."
+msgstr "هذا المنتج ليس في قائمتك."
+
+#: src/Rest.php:140
+msgid "That product isn’t available."
+msgstr "هذا المنتج غير متاح."
+
+#: assets/wishlist.js:44
+msgid "In your wishlist"
+msgstr "في قائمة أمنياتك"
+
+#: assets/wishlist.js:111
+msgid "Saved"
+msgstr "تم الحفظ"
+
+#: assets/wishlist.js:112
+#: assets/wishlist.js:125
+msgid "Couldn’t save. Please try again."
+msgstr "تعذّر الحفظ. يُرجى المحاولة مرة أخرى."
+
+#: assets/wishlist.js:139
+msgid "Give the occasion a name."
+msgstr "أعطِ المناسبة اسمًا."
+
+#: assets/wishlist.js:172
+msgid "In your cart · View cart"
+msgstr "في سلتك · عرض السلة"
+
+#: assets/wishlist.js:174
+msgid "Added to your cart as a gift"
+msgstr "أُضيف إلى سلتك كهدية"
+
+#: assets/wishlist.js:178
+msgid "Couldn’t add it. Please try again."
+msgstr "تعذّرت الإضافة. يُرجى المحاولة مرة أخرى."
+
+#: assets/wishlist.js:199
+msgid "Copied"
+msgstr "تم النسخ"
+
+#: assets/wishlist.js:200
+msgid "Link copied"
+msgstr "تم نسخ الرابط"
+
+#: assets/wishlist.js:233
+msgid "Saved to your wishlist"
+msgstr "تم الحفظ في قائمة أمنياتك"
+
+#: assets/wishlist.js:233
+msgid "Removed from your wishlist"
+msgstr "تمت الإزالة من قائمة أمنياتك"
+
+#: assets/wishlist.js:258
+msgid "Couldn’t update your wishlist. Please try again."
+msgstr "تعذر تحديث قائمة أمنياتك. حاول مرة أخرى."

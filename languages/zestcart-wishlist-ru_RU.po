@@ -1,0 +1,299 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Wishlist 1.1.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru_RU\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: zestcart-wishlist\n"
+
+#. Plugin Name of the plugin
+#: zestcart-wishlist.php
+msgid "ZestCart Wishlist"
+msgstr "ZestCart Избранное"
+
+#. Plugin URI of the plugin
+#: zestcart-wishlist.php
+msgid "https://zestcart.io"
+msgstr ""
+
+#. Description of the plugin
+#: zestcart-wishlist.php
+msgid "Shoppers save products with a heart on product pages and in the shop, see them on a Wishlist page and in My account, share their list and turn it into a gift registry."
+msgstr "Покупатели сохраняют товары сердечком на страницах товаров и в магазине, видят их на странице «Избранное» и в личном кабинете, делятся списком и могут сделать из него список подарков."
+
+#. Author of the plugin
+#: zestcart-wishlist.php
+msgid "ZestCart"
+msgstr ""
+
+#: src/Front.php:130
+#: assets/wishlist.js:44
+msgid "Add to wishlist"
+msgstr "В избранное"
+
+#. translators: %s: product name.
+#: src/Front.php:150
+#, php-format
+msgid "Save %s to wishlist"
+msgstr "Добавить «%s» в избранное"
+
+#: src/Front.php:151
+#: src/Front.php:202
+#: src/Front.php:244
+#: src/Front.php:368
+#: src/manifest-strings.php:10
+msgid "Wishlist"
+msgstr "Избранное"
+
+#. translators: %d: units bought as gifts so far.
+#: src/Front.php:171
+#, php-format
+msgid "%d bought"
+msgid_plural "%d bought"
+msgstr[0] "%d куплен"
+msgstr[1] "%d куплено"
+msgstr[2] "%d куплено"
+
+#: src/Front.php:173
+msgid "Wanted"
+msgstr "Нужно"
+
+#. translators: 1: units wanted, 2: units still needed.
+#: src/Front.php:181
+#, php-format
+msgid "Wanted %1$d · %2$d still needed"
+msgid_plural "Wanted %1$d · %2$d still needed"
+msgstr[0] "Нужно %1$d · осталось %2$d"
+msgstr[1] "Нужно %1$d · осталось %2$d"
+msgstr[2] "Нужно %1$d · осталось %2$d"
+
+#: src/Front.php:182
+msgid "All bought, thank you"
+msgstr "Всё куплено, спасибо"
+
+#: src/Front.php:187
+msgid "Buy as a gift"
+msgstr "Купить в подарок"
+
+#: src/Front.php:188
+msgid "See the product"
+msgstr "Открыть товар"
+
+#: src/Front.php:272
+msgid "This wishlist link no longer works."
+msgstr "Эта ссылка на избранное больше не работает."
+
+#. translators: %s: the owner's first name.
+#: src/Front.php:279
+#, php-format
+msgid "%s’s wishlist"
+msgstr "Избранное: %s"
+
+#: src/Front.php:280
+msgid "A shared wishlist"
+msgstr "Общий список избранного"
+
+#. translators: %s: the owner's first name.
+#: src/Front.php:328
+#, php-format
+msgid "%s’s gift registry"
+msgstr "Список подарков: %s"
+
+#: src/Front.php:329
+#: src/Front.php:347
+msgid "Gift registry"
+msgstr "Список подарков"
+
+#: src/Front.php:338
+msgid "Choose “Buy as a gift” and it’s counted here once your order is paid, so nobody buys the same thing twice."
+msgstr "Нажмите «Купить в подарок» — покупка будет учтена здесь после оплаты заказа, чтобы никто не купил одно и то же дважды."
+
+#: src/Front.php:349
+msgid "Your list is a gift registry. Friends who open your link see how many of each thing you’d like and buy them as gifts; what they buy is counted once their order is paid."
+msgstr "Ваш список — список подарков. Друзья, открывшие вашу ссылку, видят, сколько каждой вещи вы хотите, и покупают их в подарок; покупки учитываются после оплаты заказа."
+
+#: src/Front.php:350
+msgid "Moving house, getting married or celebrating? Give your list a name and it becomes a gift registry: friends see how many of each thing you’d like and buy them as gifts."
+msgstr "Переезд, свадьба или праздник? Дайте списку название — и он станет списком подарков: друзья увидят, сколько каждой вещи вы хотите, и купят их вам в подарок."
+
+#: src/Front.php:351
+msgid "Occasion"
+msgstr "Повод"
+
+#: src/Front.php:351
+msgid "Sam and Alex’s housewarming"
+msgstr "Новоселье Сэма и Алекс"
+
+#: src/Front.php:352
+msgid "Date (optional)"
+msgstr "Дата (необязательно)"
+
+#: src/Front.php:353
+msgid "A note for your guests (optional)"
+msgstr "Записка для гостей (необязательно)"
+
+#: src/Front.php:354
+msgid "Save the registry"
+msgstr "Сохранить список"
+
+#: src/Front.php:354
+msgid "Make it a gift registry"
+msgstr "Сделать списком подарков"
+
+#: src/Front.php:355
+msgid "Turn the registry off"
+msgstr "Отключить список подарков"
+
+#: src/Front.php:401
+msgid "Your wishlist is empty"
+msgstr "В избранном пока пусто"
+
+#: src/Front.php:401
+msgid "Nothing saved here yet"
+msgstr "Здесь пока ничего нет"
+
+#: src/Front.php:402
+msgid "Tap the heart on any product to save it here for later."
+msgstr "Нажмите на сердечко у любого товара, чтобы сохранить его здесь."
+
+#: src/Front.php:403
+msgid "Browse the shop"
+msgstr "Перейти в магазин"
+
+#. translators: %s: "Log in" link.
+#: src/Front.php:410
+#, php-format
+msgid "Saved in this browser. %s to keep your wishlist on every device."
+msgstr "Сохранено в этом браузере. %s, чтобы избранное было на всех ваших устройствах."
+
+#: src/Front.php:411
+#: src/Front.php:440
+msgid "Log in"
+msgstr "Войдите"
+
+#: src/Front.php:429
+msgid "Share your wishlist"
+msgstr "Поделитесь избранным"
+
+#: src/Front.php:430
+msgid "Anyone with this link can see the products on your wishlist, and your first name."
+msgstr "Любой, у кого есть эта ссылка, увидит товары из вашего избранного и ваше имя."
+
+#: src/Front.php:432
+msgid "Copy link"
+msgstr "Скопировать ссылку"
+
+#. translators: %s: "Log in" link.
+#: src/Front.php:439
+#, php-format
+msgid "%s to share your list or make it a gift registry."
+msgstr "%s, чтобы поделиться списком или сделать из него список подарков."
+
+#. translators: %s: the registry's title, e.g. "Sam and Alex's housewarming".
+#: src/Gifts.php:89
+#, php-format
+msgid "Gift for %s"
+msgstr "Подарок: %s"
+
+#: src/manifest-strings.php:11
+msgid "Shoppers save products with a heart on product pages and in the shop, find them on their Wishlist page and in My account, share the list with a link, and can turn it into a gift registry."
+msgstr "Покупатели сохраняют товары сердечком на страницах товаров и в магазине, находят их на странице «Избранное» и в личном кабинете, делятся списком по ссылке и могут сделать из него список подарков."
+
+#: src/manifest-strings.php:12
+msgid "Guests can save products without an account"
+msgstr "Гости могут сохранять товары без аккаунта"
+
+#: src/manifest-strings.php:13
+msgid "Kept in their browser, and moved to their account when they log in. Off: the heart asks them to log in first."
+msgstr "Хранится в браузере и переносится в аккаунт при входе. Если выключено, сердечко сначала предлагает войти."
+
+#: src/manifest-strings.php:14
+msgid "Show the heart on products in the shop"
+msgstr "Показывать сердечко у товаров в магазине"
+
+#: src/manifest-strings.php:15
+msgid "On product cards in the shop, categories and related products. The product page always has it."
+msgstr "На карточках товаров в магазине, категориях и похожих товарах. На странице товара оно есть всегда."
+
+#: src/manifest-strings.php:16
+msgid "Show a wishlist link next to the cart in the header"
+msgstr "Показывать ссылку на избранное рядом с корзиной в шапке"
+
+#: src/manifest-strings.php:17
+msgid "Beside ZestCart's mini cart. Elsewhere, use the [zestcart_wishlist_link] shortcode."
+msgstr "Рядом с мини-корзиной ZestCart. В других местах используйте шорткод [zestcart_wishlist_link]."
+
+#: src/manifest-strings.php:18
+msgid "Shoppers can turn their wishlist into a gift registry"
+msgstr "Покупатели могут превратить избранное в список подарков"
+
+#: src/manifest-strings.php:19
+msgid "They name the occasion and how many of each thing they'd like. Friends who open the share link buy them as gifts, and what's bought is counted once the order is paid."
+msgstr "Покупатель называет повод и указывает, сколько каждой вещи он хочет. Друзья, открывшие ссылку, покупают их в подарок, а покупки учитываются после оплаты заказа."
+
+#: src/Rest.php:39
+msgid "Please log in to save products."
+msgstr "Войдите, чтобы сохранять товары."
+
+#: src/Rest.php:47
+msgid "Gift registries are turned off in this shop."
+msgstr "Списки подарков в этом магазине отключены."
+
+#: src/Rest.php:85
+msgid "That product isn’t on your list."
+msgstr "Этого товара нет в вашем списке."
+
+#: src/Rest.php:140
+msgid "That product isn’t available."
+msgstr "Этот товар недоступен."
+
+#: assets/wishlist.js:44
+msgid "In your wishlist"
+msgstr "В избранном"
+
+#: assets/wishlist.js:111
+msgid "Saved"
+msgstr "Сохранено"
+
+#: assets/wishlist.js:112
+#: assets/wishlist.js:125
+msgid "Couldn’t save. Please try again."
+msgstr "Не удалось сохранить. Попробуйте ещё раз."
+
+#: assets/wishlist.js:139
+msgid "Give the occasion a name."
+msgstr "Назовите повод."
+
+#: assets/wishlist.js:172
+msgid "In your cart · View cart"
+msgstr "В корзине · Открыть корзину"
+
+#: assets/wishlist.js:174
+msgid "Added to your cart as a gift"
+msgstr "Добавлено в корзину как подарок"
+
+#: assets/wishlist.js:178
+msgid "Couldn’t add it. Please try again."
+msgstr "Не удалось добавить. Попробуйте ещё раз."
+
+#: assets/wishlist.js:199
+msgid "Copied"
+msgstr "Скопировано"
+
+#: assets/wishlist.js:200
+msgid "Link copied"
+msgstr "Ссылка скопирована"
+
+#: assets/wishlist.js:233
+msgid "Saved to your wishlist"
+msgstr "Добавлено в избранное"
+
+#: assets/wishlist.js:233
+msgid "Removed from your wishlist"
+msgstr "Удалено из избранного"
+
+#: assets/wishlist.js:258
+msgid "Couldn’t update your wishlist. Please try again."
+msgstr "Не удалось обновить избранное. Попробуйте ещё раз."

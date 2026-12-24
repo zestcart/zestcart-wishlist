@@ -1,0 +1,50 @@
+{
+	"manifest": 1,
+	"slug": "wishlist",
+	"name": "Wishlist",
+	"version": "1.1.0",
+	"description": "Shoppers save products with a heart on product pages and in the shop, find them on their Wishlist page and in My account, share the list with a link, and can turn it into a gift registry.",
+	"author": "ZestCart",
+	"author_url": "https://zestcart.io",
+	"text_domain": "zestcart-wishlist",
+	"requires": {
+		"zestcart": "0.1",
+		"php": "8.1",
+		"wp": "6.7"
+	},
+	"bootstrap": "src/bootstrap.php",
+	"permissions": [
+		"products:read",
+		"storefront"
+	],
+	"settings": [
+		{
+			"key": "guests",
+			"type": "toggle",
+			"label": "Guests can save products without an account",
+			"help": "Kept in their browser, and moved to their account when they log in. Off: the heart asks them to log in first.",
+			"default": true
+		},
+		{
+			"key": "cards",
+			"type": "toggle",
+			"label": "Show the heart on products in the shop",
+			"help": "On product cards in the shop, categories and related products. The product page always has it.",
+			"default": true
+		},
+		{
+			"key": "header",
+			"type": "toggle",
+			"label": "Show a wishlist link next to the cart in the header",
+			"help": "Beside ZestCart's mini cart. Elsewhere, use the [zestcart_wishlist_link] shortcode.",
+			"default": true
+		},
+		{
+			"key": "registry",
+			"type": "toggle",
+			"label": "Shoppers can turn their wishlist into a gift registry",
+			"help": "They name the occasion and how many of each thing they'd like. Friends who open the share link buy them as gifts, and what's bought is counted once the order is paid.",
+			"default": true
+		}
+	]
+}

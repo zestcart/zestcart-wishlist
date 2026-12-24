@@ -1,0 +1,352 @@
+/* Wishlist. Colours come from the theme (and ZestCart's tokens where it sets them); the filled
+   heart uses --zcwl-heart, which a theme can change. */
+:root {
+	--zcwl-heart: #e0245e;
+}
+
+.zcwl-heart {
+	flex: none;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 1.8;
+	stroke-linejoin: round;
+	transition: transform 0.15s ease, fill 0.15s ease;
+}
+
+.zcwl-toggle.is-active .zcwl-heart {
+	fill: var(--zcwl-heart);
+	stroke: var(--zcwl-heart);
+}
+
+.zcwl-toggle:active .zcwl-heart {
+	transform: scale(0.85);
+}
+
+/* On cards, a filled heart stays showing, not only on hover. */
+.zc-card__actions:has(.zcwl-toggle.is-active) {
+	opacity: 1;
+	transform: none;
+}
+
+.zc-card__action.zcwl-toggle.is-active,
+.zc-card__action.zcwl-toggle.is-active:hover {
+	background: var(--zc-bg, #fff);
+	color: var(--zcwl-heart);
+}
+
+/* Header link, beside the mini cart. */
+.zcwl-link {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	margin-inline: 0.75rem 0.35rem;
+	padding: 0.25rem;
+	color: inherit;
+	vertical-align: middle;
+}
+
+.zcwl-link .zcwl-heart {
+	width: 22px;
+	height: 22px;
+	stroke-width: 1.75;
+}
+
+.zcwl-link__count {
+	position: absolute;
+	top: -0.2rem;
+	right: -0.35rem;
+	min-width: 1.15rem;
+	height: 1.15rem;
+	padding: 0 0.3rem;
+	border-radius: 999px;
+	background: var(--wp--preset--color--contrast, #111);
+	color: var(--wp--preset--color--base, #fff);
+	font-size: 0.7rem;
+	font-weight: 700;
+	line-height: 1.15rem;
+	text-align: center;
+}
+
+.zcwl-link__count[hidden] {
+	display: none;
+}
+
+/* The Wishlist page. */
+.zcwl-page {
+	--zcwl-line: color-mix(in srgb, currentColor 14%, transparent);
+	--zcwl-muted: color-mix(in srgb, currentColor 62%, transparent);
+}
+
+.zcwl-page [hidden] {
+	display: none !important;
+}
+
+.zcwl-page__title {
+	margin: 0 0 1.25rem;
+}
+
+.zcwl-list .zc-card__actions {
+	opacity: 1;
+	transform: none;
+}
+
+.zcwl-note {
+	margin: 0 0 1.25rem;
+	color: var(--zcwl-muted);
+	font-size: 0.95rem;
+}
+
+.zcwl-empty {
+	max-width: 28rem;
+	margin: 2rem auto;
+	text-align: center;
+}
+
+.zcwl-empty .zcwl-heart {
+	width: 44px;
+	height: 44px;
+	color: var(--zcwl-muted);
+	stroke-width: 1.4;
+}
+
+.zcwl-empty .zcwl-empty__title {
+	margin: 0.75rem 0 0.25rem;
+	color: inherit;
+	font-size: 1.25rem;
+	font-weight: 600;
+}
+
+.zcwl-empty p {
+	margin-top: 0.4rem;
+	color: var(--zcwl-muted);
+}
+
+.zcwl-empty .wp-element-button {
+	display: inline-block;
+	margin-top: 0.75rem;
+	text-decoration: none;
+}
+
+.zcwl-share {
+	max-width: 40rem;
+	margin-top: 2.5rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--zcwl-line);
+}
+
+.zcwl-share label {
+	font-weight: 600;
+}
+
+.zcwl-share__help {
+	margin: 0.25rem 0 0.75rem;
+	color: var(--zcwl-muted);
+	font-size: 0.9rem;
+}
+
+.zcwl-share__row {
+	display: flex;
+	gap: 0.5rem;
+}
+
+.zcwl-share__row input {
+	flex: 1;
+	min-width: 0;
+	padding: 0.6rem 0.8rem;
+	border: 1px solid var(--zcwl-line);
+	border-radius: 8px;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	font-size: 0.9rem;
+}
+
+.zcwl-share__row .wp-element-button {
+	flex: none;
+	cursor: pointer;
+}
+
+@media (max-width: 480px) {
+	.zcwl-share__row {
+		flex-direction: column;
+	}
+}
+
+/* ---- Gift registry ---- */
+
+.zcwl-registry {
+	max-width: 40rem;
+	margin-top: 2rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--zcwl-line);
+}
+
+.zcwl-registry fieldset {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.zcwl-registry legend {
+	padding: 0;
+	font-weight: 600;
+}
+
+.zcwl-registry__fields {
+	display: grid;
+	grid-template-columns: 1fr 12rem;
+	gap: 0.75rem;
+}
+
+.zcwl-registry__fields label {
+	display: grid;
+	gap: 0.3rem;
+	font-size: 0.9rem;
+}
+
+.zcwl-registry__note {
+	grid-column: 1 / -1;
+}
+
+.zcwl-registry input,
+.zcwl-registry textarea,
+.zcwl-gift__wanted input {
+	width: 100%;
+	padding: 0.55rem 0.75rem;
+	border: 1px solid var(--zcwl-line);
+	border-radius: 8px;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+}
+
+.zcwl-registry__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+	margin: 1rem 0 0;
+}
+
+.zcwl-registry__actions .wp-element-button {
+	cursor: pointer;
+}
+
+.zcwl-registry__off {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--zcwl-muted);
+	font: inherit;
+	font-size: 0.9rem;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.zcwl-registry__status {
+	color: var(--zcwl-muted);
+	font-size: 0.9rem;
+}
+
+.zcwl-registry.is-busy {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+.zcwl-registry-head {
+	max-width: 44rem;
+	margin-bottom: 2rem;
+}
+
+.zcwl-registry-head__kicker {
+	margin: 0 0 0.25rem;
+	color: var(--zcwl-muted);
+	font-size: 0.85rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.zcwl-registry-head .zcwl-page__title {
+	margin: 0 0 0.5rem;
+}
+
+.zcwl-registry-head__date {
+	margin: 0 0 0.5rem;
+	font-weight: 600;
+}
+
+.zcwl-registry-head__note {
+	margin: 0 0 0.75rem;
+}
+
+.zcwl-registry-head__help {
+	margin: 0;
+	color: var(--zcwl-muted);
+	font-size: 0.9rem;
+}
+
+.zcwl-gift {
+	display: grid;
+	gap: 0.5rem;
+	margin-top: auto;
+	padding: 0.75rem 0 0;
+	font-size: 0.9rem;
+}
+
+.zcwl-gift__count {
+	margin: 0;
+	color: var(--zcwl-muted);
+}
+
+.zcwl-gift.is-done .zcwl-gift__count {
+	color: inherit;
+	font-weight: 600;
+}
+
+.zcwl-gift__buy {
+	width: 100%;
+	cursor: pointer;
+}
+
+.zcwl-gift__buy.is-busy {
+	opacity: 0.6;
+	cursor: progress;
+}
+
+.zcwl-gift__added,
+.zcwl-gift__see {
+	font-weight: 600;
+}
+
+.zcwl-gift--own {
+	grid-template-columns: auto 1fr;
+	align-items: center;
+}
+
+.zcwl-gift__wanted {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.zcwl-gift__wanted input {
+	width: 4.5rem;
+	padding: 0.35rem 0.5rem;
+}
+
+.zcwl-gift__bought {
+	color: var(--zcwl-muted);
+	text-align: end;
+}
+
+@media (max-width: 480px) {
+	.zcwl-registry__fields {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.zcwl-heart {
+		transition: none;
+	}
+}
